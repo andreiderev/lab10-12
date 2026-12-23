@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<title>Підсумковий звіт — SciPy Numerical Analysis (Варіант 13)</title>
+<style>
+  body { font-family: 'Segoe UI', Arial, sans-serif; margin: 30px; color: #222; background: #fafafa; }
+  h1, h2 { color: #1b3a57; }
+  table { border-collapse: collapse; width: 100%; max-width: 820px; margin-bottom: 24px; background: #fff; }
+  th, td { border: 1px solid #ccc; padding: 8px 12px; text-align: left; }
+  th { background: #1b3a57; color: #fff; }
+  .chart img { max-width: 820px; width: 100%; border: 1px solid #ddd; margin: 12px 0; background: #fff; }
+</style>
+</head>
+<body>
+  <h1>Автоматичний підсумковий звіт: Чисельні методи та оптимізація (SciPy)</h1>
+  <h2>1. Зведені результати обчислень</h2>
+  <table>
+    <tr><th>Задача</th><th>Метод SciPy</th><th>Ключові результати</th></tr>
+    <tr>
+      <td>Нелінійна апроксимація</td>
+      <td>scipy.optimize.curve_fit</td>
+      <td>a=4.55859, b=0.24749, ω=1.58873, c=1.78988; RMSE=0.13787, R²=0.99235</td>
+    </tr>
+    <tr>
+      <td>Кубічна сплайн-інтерполяція</td>
+      <td>scipy.interpolate.CubicSpline</td>
+      <td>min=-1.36798, max=6.3548</td>
+    </tr>
+    <tr>
+      <td>Чисельне інтегрування</td>
+      <td>scipy.integrate.quad / simpson</td>
+      <td>Інтервал [0.0, 10.0]: quad=18.329317 (±2.198e-13), simpson=18.186548</td>
+    </tr>
+    <tr>
+      <td>1D-оптимізація моделі</td>
+      <td>scipy.optimize.minimize_scalar</td>
+      <td>min=0.72707 при x=5.835; max=3.52368 при x=3.85758</td>
+    </tr>
+    <tr>
+      <td>2D-оптимізація Розенброка</td>
+      <td>scipy.optimize.minimize (BFGS)</td>
+      <td>Оптимум=[0.999998, 0.999996], f*=7.174e-12, ітерацій=34</td>
+    </tr>
+    <tr>
+      <td>Система нелінійних рівнянь</td>
+      <td>scipy.optimize.root (hybr)</td>
+      <td>Розв'язок=[-1.103225, 1.668201], норма нев'язки=5.692e-13</td>
+    </tr>
+  </table>
+  <h2>2. Графічні матеріали</h2>
+  <div class="chart"><img src="chart1_approx_interp.png" alt="chart1_approx_interp.png"></div>
+<div class="chart"><img src="chart2_integration_extrema.png" alt="chart2_integration_extrema.png"></div>
+<div class="chart"><img src="chart3_2d_opt_system.png" alt="chart3_2d_opt_system.png"></div>
+</body>
+</html>

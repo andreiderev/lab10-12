@@ -1,0 +1,61 @@
+{
+    "curve_fit": {
+        "params": {
+            "a": 4.55859,
+            "b": 0.24749,
+            "omega": 1.58873,
+            "c": 1.78988
+        },
+        "rmse": 0.13787,
+        "r2": 0.99235
+    },
+    "interpolation": {
+        "spline_min": -1.36798,
+        "spline_max": 6.3548
+    },
+    "integration": {
+        "interval": [
+            0.0,
+            10.0
+        ],
+        "quad_value": 18.329317,
+        "quad_abs_error": 2.198e-13,
+        "simpson_discrete_value": 18.186548
+    },
+    "optimization_1d": {
+        "bounds": [
+            0.0,
+            10.0
+        ],
+        "x_min": 5.835,
+        "f_min": 0.72707,
+        "x_max": 3.85758,
+        "f_max": 3.52368
+    },
+    "optimization_2d": {
+        "method": "BFGS",
+        "start_point": [
+            -1.2,
+            1.5
+        ],
+        "opt_point": [
+            0.999998,
+            0.999996
+        ],
+        "f_opt": 7.174e-12,
+        "iterations": 34,
+        "success": false
+    },
+    "nonlinear_system": {
+        "initial_guess": [
+            0.5,
+            1.5
+        ],
+        "solution": [
+            -1.103225,
+            1.668201
+        ],
+        "residual_norm": 5.692e-13,
+        "success": true
+    }
+}
